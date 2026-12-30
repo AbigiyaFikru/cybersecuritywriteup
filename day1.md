@@ -1,0 +1,1 @@
+This is Abigiya Fikru. A Software Engineering student trying to learn more about the cybersecurity wold more. This is my first commit to the Cybersecuritywriteup repository to document my journey. 
